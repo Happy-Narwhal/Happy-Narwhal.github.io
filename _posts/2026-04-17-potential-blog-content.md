@@ -6,6 +6,8 @@ categories:
 description: Potential subjects to write about for the blog, or turn into training later.
 share_image: /assets/images/blog/potential-blog-content.png
 share_image_alt: Potential blog content chart
+discussion_linkedin: https://www.linkedin.com/posts/bjornlinder_various-topics-im-considering-writing-about-share-7453057521885323264-uCyH/
+discussion_facebook: https://www.facebook.com/share/p/18wMgHPt3u/
 keywords: startup business strategy, marketing strategy, growth content, branding, SEO, RoR blog, devops blog
 redirect_from:
   - /blog/2026/04/17/potential-blog-content/
@@ -47,7 +49,8 @@ Here’s the current landscape of what I’m working on:
 
 ### Agentic Coding
 
-- Prompt-driven development
+- <a href='blog/2026/06/15/modern-agentic-workflow-skillsets/'>Agentic Workflow: Skillsets</a>
+- Prompt-driven development customization
 - Prompt engineering in ChatGPT
 - Using agents effectively in coding workflows
 
