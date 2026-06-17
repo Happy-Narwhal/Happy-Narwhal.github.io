@@ -4,7 +4,9 @@ date: 2026-06-15
 categories:
   - agentic-coding
   - ruby-on-rails
-description: The directions of agentic tools and workflows
+discussion_linkedin: https://www.linkedin.com/posts/bjornlinder_the-modern-agentic-workflow-skillsets-why-share-7472829378406572032-dQ3s/
+discussion_facebook: https://www.facebook.com/share/p/1983zzQhpe/
+description: Using skillsets in customizing agentic workflows
 keywords: agent customization, cursor cloud, agent skillsets
 
 ---
@@ -51,14 +53,6 @@ I'm also testing out a rule-generating workflow. Rather than manually maintainin
 <a href="https://forum.cursor.com/t/how-to-force-your-cursor-ai-agent-to-always-follow-your-rules-using-auto-rule-generation-techniques/80199">https://forum.cursor.com/t/how-to-force-your-cursor-ai-agent-to-always-follow-your-rules-using-auto-rule-generation-techniques/80199</a>
 
 I currently use Cursor as my main agent editor: <a href='https://cursor.com/referral?code=6DANOTJFXB8A'>https://cursor.com/referral?code=6DANOTJFXB8A</a>
-
-### Open Problems
-
-Frameworks evolve. New versions of Rails, React, and other dependencies introduce new conventions and deprecate old ones. Skills built around those frameworks require maintenance just like any other dependency. Once you've customized a downloaded skillset, updating to newer versions becomes more difficult.
-
-Sharing configurations across repositories and machines is another challenge. Most current solutions are tied closely to a specific editor or repository structure, making portability difficult.
-
-Agent tooling is beginning to address some of these problems, but distribution, synchronization, and maintenance of skillsets still feels early compared to the package management ecosystems developers are accustomed to.
 
 ### Recommended Resources
 
