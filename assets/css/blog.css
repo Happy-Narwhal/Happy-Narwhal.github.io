@@ -94,6 +94,33 @@
   list-style-type: square;
 }
 
+/* Markdown tables in posts */
+.blog-layout-main .post__content table {
+  width: 100%;
+  max-width: 42em;
+  border-collapse: collapse;
+  margin: var(--spacing-md) 0;
+}
+
+.blog-layout-main .post__content th,
+.blog-layout-main .post__content td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.blog-layout-main .post__content th {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-secondary);
+  background: rgba(35, 57, 93, 0.06);
+}
+
+.blog-layout-main .post__content tbody tr:nth-child(even) {
+  background: rgba(35, 57, 93, 0.03);
+}
+
 .blog-sidebar {
   padding: var(--spacing-md);
   background: rgba(35, 57, 93, 0.06);
