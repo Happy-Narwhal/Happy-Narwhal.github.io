@@ -1,0 +1,62 @@
+/* Resources page */
+
+.resources-page {
+  padding-bottom: var(--spacing-xl);
+}
+
+.resources-header {
+  margin-bottom: var(--spacing-lg);
+}
+
+.resources-subtitle {
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--color-text);
+  margin: 0 0 var(--spacing-md);
+}
+
+.resources-columns {
+  align-items: flex-start;
+}
+
+.resources-column {
+  margin-bottom: var(--spacing-lg);
+}
+
+.resources-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.resources-section h2.title:has(+ .resources-section-subtitle) {
+  margin-bottom: 0px;
+}
+
+.resources-section-subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--color-text);
+  margin: 0 0 var(--spacing-lg);
+}
+
+.resources-list {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.resources-list li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.resources-source {
+  font-size: 0.9em;
+  color: var(--color-text);
+  opacity: 0.85;
+}
+
+@media (max-width: 991px) {
+  .resources-column + .resources-column {
+    margin-top: var(--spacing-md);
+  }
+}
