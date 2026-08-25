@@ -49,12 +49,6 @@
   line-height: 1.5;
 }
 
-.resources-source {
-  font-size: 0.9em;
-  color: var(--color-text);
-  opacity: 0.85;
-}
-
 @media (max-width: 991px) {
   .resources-column + .resources-column {
     margin-top: var(--spacing-md);
