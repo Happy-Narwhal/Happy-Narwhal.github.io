@@ -1,0 +1,43 @@
+---
+description: Prefer shared layout primitives over page-specific CSS when building or editing pages
+alwaysApply: true
+---
+
+# Layout & CSS conventions
+
+When creating or editing pages, **reuse existing layout classes** instead of inventing page-scoped wrappers (e.g. avoid `home-experience-inner`). Content can be unique; layout shells should be shared.
+
+## Prefer these primitives (`assets/css/layout.css`)
+
+| Class | Use for |
+|-------|---------|
+| `.container` | Bootstrap-style content width (Resources, Remote Talent, blog) |
+| `.row` | Flex row wrapping columns |
+| `.col-6` | Half width (all breakpoints) |
+| `.col-md-3` / `.col-md-6` | Quarter / half from `min-width: 992px` |
+| `.section-block` | Site content band + **consistent vertical section spacing** (`margin-bottom`) |
+| `.section-block--stack` | Vertical flex stack inside that band |
+| `.section-block--centered` | Text alignment / padding for centered intros (does not change section spacing) |
+| `.center-split` | Equal two-panel layout (text + image) |
+| `.media-pair` | Side-by-side media + related block (e.g. logos + profile) |
+| `.title` / `.title--left` | Section headings |
+| `.lede` | Short supporting line under a hero heading |
+| `.prose` | Body copy block |
+| `.offerings` | Stacked titled service blurbs |
+| `.profile` / `.profile__*` | Compact person block (photo + name + tagline) |
+| `.section-note` | Centered closing note under a section |
+| `.type-section` | Full-width padded type block (`utilities.css`) |
+| `.div-center` | Centered flex column (`utilities.css`) |
+
+## Rules of thumb
+
+1. **Layout first, content second** — if two sections share structure (same width, same 2-column split, same stacked offerings), they share classes. Only add a new class when no existing primitive fits.
+2. **Do not invent one-off section wrappers** like `home-*` for width/centering/flex — extend or compose the table above.
+3. **Use `.row` + `.col-*` for multi-column content grids** (cards, benefit columns). Use **`.center-split`** for a single equal text|image pair. Use **`.media-pair`** when two media/identity items sit side by side without needing the grid gutters.
+4. **Page-specific CSS** (`resources.css`, `services.css`, `blog.css`) is for content styling of that page only — not for reinventing page width or two-column shells.
+5. **Global CSS entry** is `main.css` (variables → reset → typography → layout → components → utilities). Do not revive `layout_stylesheet.css` / `about-us_stylesheet.css`.
+6. Before adding a new layout rule, check whether an existing class already does it; before deleting a grid class, grep the repo for usage.
+
+## Why `.row` / `.col-*` were underused
+
+The grid in this repo is a **trimmed** Bootstrap subset (only the columns we actually use). Prefer those remaining columns over one-off flex wrappers. Do not paste the full Bootstrap grid back in (but ok to add pieces when fitting).
