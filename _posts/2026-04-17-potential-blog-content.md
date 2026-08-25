@@ -13,7 +13,7 @@ redirect_from:
   - /blog/2026/04/17/potential-blog-content/
 ---
 
-This is a running list of topics I’m knowledgeable about and planning to either write about or integrate into training offered (<a href='/consulting.html#training'>current training topics are over here</a>). It also depends on interest - which of these would you like to see a post on?
+This is a running list of topics I’m knowledgeable about and planning to either write about or integrate into training offered. It also depends on interest - which of these would you like to see a post on?
 
 Here’s the current landscape of what I’m working on:
 
