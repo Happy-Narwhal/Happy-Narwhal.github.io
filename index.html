@@ -1,9 +1,9 @@
 ---
 id: home
 layout: base
-title: Build Better. Spend Smarter.
-description: Development, consulting, and team support for startups and small businesses.
-keywords: website development, custom applications, software consulting, developer training, startup product strategy
+title: Software development without the overhead.
+description: I build and improve web applications for startups and small businesses — from prototypes and new products to existing production systems.
+keywords: web application development, ruby on rails, technical consulting, production systems, startup development
 og_image: /assets/images/bjorn.jpg
 redirect_from:
   - /consulting
@@ -15,48 +15,102 @@ redirect_from:
   - /development
   - /development.html
 ---
-<section id="banner" class="section-block section-block--centered">
-  <div class="headline-bar"></div>
-  <h2 class="main">Build Better. Spend Smarter.</h2>
-  <p class="lede">Development, consulting, and team support for startups and small businesses.</p>
-</section>
+<link rel="stylesheet" href="/assets/css/home.css" />
 
-<section id="experience" class="section-block section-block--stack">
-  <h2 class="title title--left">Experience</h2>
-  <div class="prose">
-    <p>I've worked across startups, SaaS, e-commerce, and enterprise systems, from early-stage products to established production environments.</p>
-    <p>Available for project work, remote development roles, and technical consulting.</p>
-  </div>
-  <div class="media-pair">
-    <img class="img media-pair__logo" src="/assets/images/company-logos.jpg" alt="Logos of companies I've worked with" />
-    <div class="profile">
-      <img class="img profile__photo" src="/assets/images/bjorn.jpg" alt="Bjorn Linder" />
-      <h3 class="profile__name">Bjorn Linder</h3>
-      <p class="profile__tagline">MBA · Software · Product · Strategy</p>
-    </div>
+<section id="banner" class="section-block section-block--centered">
+  <h1 class="main">Software development without the overhead.</h1>
+  <p class="lede">I build and improve web applications for startups and small businesses — from prototypes and new products to existing production systems.</p>
+  <p class="hero-services">Development · Technical consulting · Engineering support</p>
+  <div class="actions">
+    <a class="btn" href="#contact">Let’s Talk</a>
+    <a class="btn btn--ghost" href="#work">See My Work</a>
   </div>
 </section>
 
 <section id="how-i-can-help" class="section-block">
   <h2 class="title">How I Can Help</h2>
-  <figure class="center-split">
-    <figcaption class="second">
-      <div class="offerings">
-        <div>
-          <h3>Development</h3>
-          <p>Applications, prototypes, and production systems.</p>
-        </div>
-        <div>
-          <h3>Consulting &amp; Training</h3>
-          <p>Technical guidance, code review, team efficiency, continuous integration improvements, and developer workflows.</p>
-        </div>
-        <div>
-          <h3>Startup &amp; Product Strategy</h3>
-          <p>Evaluate ideas, choose technologies, and plan the team needed to build them.</p>
-        </div>
+  <div class="row row--gap">
+    <div class="col-md-4">
+      <article class="card">
+        <h3>Development</h3>
+        <p>Web applications, prototypes, new features, and production systems. Ruby on Rails, with React and TypeScript where they fit.</p>
+      </article>
+    </div>
+    <div class="col-md-4">
+      <article class="card">
+        <h3>Technical Consulting</h3>
+        <p>Architecture, code review, testing, CI/CD, developer workflows, and help working through difficult technical decisions.</p>
+      </article>
+    </div>
+    <div class="col-md-4">
+      <article class="card">
+        <h3>Engineering Support</h3>
+        <p>Extra engineering capacity, developer mentoring, and help building or improving remote development teams.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section-block">
+  <h2 class="title">Selected Work</h2>
+  <div class="row row--gap">
+    <div class="col-md-6">
+      <article class="card card--work">
+        <a class="card__hit" href="https://draftchess.net" target="_blank" rel="noopener">
+          <div class="card__media">
+            <img src="/assets/images/portfolio/draftchess.png" width="973" height="775" alt="" />
+          </div>
+          <div class="card__body">
+            <h3>DraftChess</h3>
+            <p>Draft pieces strategically and play other people, AI, or watch AI vs AI. Built with Node.js, React, TypeScript, PostgreSQL, and WebSockets.</p>
+            <span class="card__link">Visit DraftChess →</span>
+          </div>
+        </a>
+      </article>
+    </div>
+    <div class="col-md-6">
+      <article class="card card--work">
+        <a class="card__hit" href="https://earthenart.rocks" target="_blank" rel="noopener">
+          <div class="card__media">
+            <img src="/assets/images/portfolio/earthenart.png" width="1028" height="905" alt="" />
+          </div>
+          <div class="card__body">
+            <h3>Earthen Art Rocks</h3>
+            <p>Custom Ruby on Rails e-commerce platform with product variants, shipping, checkout, and Stripe payments.</p>
+            <span class="card__link">Visit Earthen Art →</span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section-block">
+  <div class="row row--gap">
+    <div class="col-md-4">
+      <img class="about-photo" src="/assets/images/bjorn.jpg" width="768" height="960" alt="Bjorn Linder" />
+    </div>
+    <div class="col-md-8">
+      <h2 class="title title--left">Hi, I'm Bjorn.</h2>
+      <div class="prose">
+        <p>I'm a software engineer and consultant with 13+ years of experience building web applications. I work directly with clients — no account managers or layers between you and the person doing the work.</p>
+        <p class="profile__tagline">MBA · Software Development · Product</p>
       </div>
-    </figcaption>
-    <img class="img" src="/assets/images/strategy-session.png" alt="Strategy session" />
-  </figure>
-  <p class="section-note">Engagements range from one-off consultations to ongoing development and support.</p>
+    </div>
+  </div>
+  <div class="credibility">
+    <p>13+ years · Startups · SaaS · E-commerce · Enterprise</p>
+    <ul class="logo-row" aria-label="Companies I've worked with">
+      <li><img src="/assets/images/logos/g.png" alt="" /></li>
+      <li><img src="/assets/images/logos/german-riding.png" alt="German Riding" /></li>
+      <li><img src="/assets/images/logos/asterisk.png" alt="LocaliQ" /></li>
+      <li><img src="/assets/images/logos/sportradar.png" alt="Sportradar" /></li>
+      <li><img src="/assets/images/logos/woxxer.png" alt="Woxxer" /></li>
+      <li><img src="/assets/images/logos/helyum.png" alt="Helyum" /></li>
+      <li class="logo-row__pair">
+        <img src="/assets/images/logos/event-my.png" alt="Event My" />
+        <img src="/assets/images/logos/bank-of-america.png" alt="Bank of America" />
+      </li>
+    </ul>
+  </div>
 </section>

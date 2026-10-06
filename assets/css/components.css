@@ -67,26 +67,33 @@
 }
 
 .contact1-form-btn {
-  display: flex;
+  display: inline-flex;
   justify-content: center;
   align-items: center;
-  width: 50%;
-  min-width: 160px;
-  height: 50px;
-  padding: 12px var(--spacing-xl);
-  background-image: linear-gradient(to right, #a29bfe 0%, #87ceeb 100%);
-  border-radius: 10px;
-  font-size: 20px;
-  color: #fff;
+  width: auto;
+  min-width: 11rem;
+  min-height: 3rem;
+  height: auto;
+  padding: 0.7rem 1.35rem;
+  background: #fff;
+  border-radius: 6px;
+  border: 2px solid #fff;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-secondary);
   line-height: 1.2;
-  text-transform: uppercase;
-  transition: opacity 0.8s ease;
-  border: none;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  transition: background var(--transition-base), color var(--transition-base), border-color var(--transition-base);
   cursor: pointer;
 }
 
 .contact1-form-btn:hover {
-  opacity: 0.5;
+  opacity: 1;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
 }
 
 .validate-input {

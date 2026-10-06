@@ -1,0 +1,311 @@
+/* Homepage: hero, service cards, selected work, credibility, short about */
+
+html {
+  scroll-behavior: smooth;
+}
+
+#work,
+#how-i-can-help,
+#about,
+#contact {
+  scroll-margin-top: 8rem;
+}
+
+.page-wrapper > .section-block {
+  margin-bottom: 7.5rem;
+}
+
+#banner {
+  padding-top: 3rem;
+  padding-bottom: 0;
+  margin-bottom: 5rem;
+}
+
+#banner .main {
+  max-width: 18em;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--color-secondary);
+  font-size: clamp(2rem, 3vw, 2.35rem);
+  line-height: 1.15;
+}
+
+#banner .lede {
+  max-width: 38rem;
+  margin-top: var(--spacing-sm);
+  line-height: 1.55;
+}
+
+.hero-services {
+  margin: var(--spacing-md) 0 0;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--color-secondary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: var(--spacing-md);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.7rem 1.35rem;
+  border-radius: 6px;
+  border: 2px solid var(--color-secondary);
+  background: var(--color-secondary);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+.btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-secondary);
+}
+
+.btn--ghost:hover {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: #fff;
+}
+
+.btn:focus-visible,
+.card__hit:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.section-block > .title {
+  color: var(--color-secondary);
+}
+
+.row--gap {
+  --bs-gutter-y: 1.5rem;
+  margin-left: calc(var(--bs-gutter-x) * -0.5);
+  margin-right: calc(var(--bs-gutter-x) * -0.5);
+}
+
+.card {
+  height: 100%;
+  padding: var(--spacing-lg) var(--spacing-md);
+  border: 1px solid rgba(35, 57, 93, 0.14);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.card h3 {
+  margin: 0 0 var(--spacing-sm);
+  text-align: left;
+  color: var(--color-secondary);
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.card p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.card--work {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  transition: border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card--work:hover {
+  border-color: rgba(35, 57, 93, 0.28);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(35, 57, 93, 0.1);
+}
+
+.card__hit {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card__hit:hover .card__link,
+.card__hit:focus-visible .card__link {
+  color: var(--color-primary);
+}
+
+.card__media {
+  height: 280px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  background: #f4f6f8;
+}
+
+.card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.card__link {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: var(--spacing-md);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  text-decoration: none;
+}
+
+.card__link:hover {
+  color: var(--color-primary);
+}
+
+.about-photo {
+  display: block;
+  width: min(100%, 200px);
+  height: auto;
+  margin: 0 auto;
+}
+
+.credibility {
+  margin: 60px auto 0;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+  color: var(--color-secondary);
+}
+
+.credibility p {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.logo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Event My and Bank of America wrap together, so a short row
+   never leaves Bank of America on a line by itself. */
+.logo-row__pair {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.5rem;
+  max-width: 100%;
+}
+
+.logo-row li {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  margin: 0;
+  line-height: 0;
+}
+
+.logo-row img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-height: 40px;
+  max-width: none;
+  object-fit: contain;
+}
+
+#about .row {
+  align-items: center;
+}
+
+#about .title {
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-secondary);
+}
+
+#about .profile__tagline {
+  margin-top: var(--spacing-md);
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+@media (min-width: 1200px) {
+  #banner .main {
+    max-width: none;
+    white-space: nowrap;
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 598px) {
+  #banner {
+    padding-top: var(--spacing-lg);
+    margin-bottom: 3.5rem;
+  }
+
+  #banner .main {
+    max-width: 12em;
+    font-size: 1.85rem;
+    white-space: normal;
+  }
+
+  .page-wrapper > .section-block {
+    margin-bottom: 4.5rem;
+  }
+
+  #about .title--left,
+  #about .prose,
+  #about .profile__tagline {
+    text-align: center;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: min(100%, 16rem);
+  }
+}
