@@ -14,7 +14,7 @@ When creating or editing pages, **reuse existing layout classes** instead of inv
 | `.container` | Bootstrap-style content width (Resources, Remote Talent, blog) |
 | `.row` | Flex row wrapping columns |
 | `.col-6` | Half width (all breakpoints) |
-| `.col-md-3` / `.col-md-6` | Quarter / half from `min-width: 992px` |
+| `.col-md-3` / `.col-md-4` / `.col-md-6` / `.col-md-8` | Quarter / third / half / two-thirds from `min-width: 992px` |
 | `.section-block` | Site content band + **consistent vertical section spacing** (`margin-bottom`) |
 | `.section-block--stack` | Vertical flex stack inside that band |
 | `.section-block--centered` | Text alignment / padding for centered intros (does not change section spacing) |

@@ -29,10 +29,10 @@
     {%- else -%}
       {%- assign cat_posts = site.posts | where_exp: "post", "post.path contains '___no_match___'" | sort: 'date' | reverse -%}
     {%- endif -%}
-    <section class="blog-sidebar-category{%- if nav_cat == slug -%} is-active{%- endif -%}">
+    <section class="blog-sidebar-category{%- if nav_cat == slug %} is-active{% endif -%}">
       <a
         href="{{ href | relative_url }}"
-        class="blog-sidebar-category-link{%- if nav_cat == slug -%} is-active{%- endif -%}"
+        class="blog-sidebar-category-link{%- if nav_cat == slug %} is-active{% endif -%}"
         {%- if nav_cat == slug -%}aria-current="page"{%- endif -%}
       >{{ label }}</a>
       <ul class="blog-sidebar-posts" role="list">
@@ -40,7 +40,7 @@
           <li class="blog-sidebar-post blog-sidebar-post-empty">No posts yet.</li>
         {%- else -%}
           {%- for p in cat_posts -%}
-            <li class="blog-sidebar-post{%- if p.url == cur_url -%} is-current{%- endif -%}">
+            <li class="blog-sidebar-post{%- if p.url == cur_url %} is-current{% endif -%}">
               <span class="blog-sidebar-post-index" aria-hidden="true">{{ forloop.index }}</span>
               <div class="blog-sidebar-post-body">
                 {%- if p.url == cur_url -%}
