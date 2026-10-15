@@ -3,6 +3,8 @@ title: "Teach Your AI Agent to Ask Why"
 date: 2026-10-10
 categories:
   - agentic-coding
+discussion_linkedin: https://www.linkedin.com/feed/update/urn:li:activity:7516324209569214464/
+discussion_facebook: https://www.facebook.com/share/p/1F4vVd8zNP/
 description: "Make agents fix the code at the source that instead of patching the symptom."
 keywords: agentic coding, AI bug fixes, Cursor rules, agent skills, symptom patch, debug at source
 ---
