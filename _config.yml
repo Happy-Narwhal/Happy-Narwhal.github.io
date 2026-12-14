@@ -4,10 +4,17 @@ description: Modern Software Development
 url: "https://happynarwhal.rocks"
 permalink: /blog/:year/:month/:day/:title/
 
+# A custom exclude replaces Jekyll's defaults, which already skip these paths.
+# vendor/bundle is where Bundler installs gems when the path is set locally.
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
 
 collections:
   pages:
