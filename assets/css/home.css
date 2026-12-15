@@ -1,4 +1,4 @@
-/* Homepage: hero, service cards, selected work, credibility, short about */
+/* Homepage: hero, service cards, my sites, credibility, short about */
 
 html {
   scroll-behavior: smooth;
@@ -9,10 +9,6 @@ html {
 #about,
 #contact {
   scroll-margin-top: 8rem;
-}
-
-.page-wrapper > .section-block {
-  margin-bottom: 7.5rem;
 }
 
 #banner {
@@ -90,7 +86,8 @@ html {
 }
 
 .btn:focus-visible,
-.card__hit:focus-visible {
+.site-feature__hit:focus-visible,
+.site-card__hit:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;
 }
@@ -127,69 +124,118 @@ html {
   line-height: 1.6;
 }
 
-.card--work {
-  display: flex;
-  flex-direction: column;
-  padding: 0;
+
+#work h3 {
+  margin: 0 0 0.45rem;
+  text-align: left;
+  color: var(--color-secondary);
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+#work p {
+  margin: 0;
+  text-align: left;
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.site-kicker {
+  margin-bottom: 0.35rem;
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.site-stack {
+  margin-top: 0.85rem;
+  color: #8a93a3;
+  font-size: 0.95rem;
+}
+
+.site-link {
+  display: inline-block;
+  margin-top: 0.85rem;
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.site-feature {
+  margin-bottom: 1.75rem;
+  padding: 1.5rem 1.25rem;
+  border-radius: 22px;
+  background: #e8f4fb;
+}
+
+.site-feature__hit {
+  align-items: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-feature__copy {
+  padding-right: 0.5rem;
+}
+
+.site-feature__media {
   overflow: hidden;
-  transition: border-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(35, 57, 93, 0.12);
 }
 
-.card--work:hover {
-  border-color: rgba(35, 57, 93, 0.28);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(35, 57, 93, 0.1);
+.site-feature__media img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: top center;
 }
 
-.card__hit {
+.site-card__hit {
   display: flex;
   flex-direction: column;
-  flex: 1;
   height: 100%;
   color: inherit;
   text-decoration: none;
 }
 
-.card__hit:hover .card__link,
-.card__hit:focus-visible .card__link {
-  color: var(--color-primary);
-}
-
-.card__media {
-  height: 280px;
-  flex: 0 0 auto;
+.site-card__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 260px;
+  margin-bottom: 1rem;
   overflow: hidden;
-  background: #f4f6f8;
+  border-radius: 16px;
 }
 
-.card__media img {
+.site-card__media--chess {
+  background: #2a3038;
+}
+
+.site-card__media--shop {
+  background: #f3eadf;
+}
+
+.site-card__media img {
   display: block;
   width: 100%;
   height: 100%;
-  max-width: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
 }
 
-.card__body {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: var(--spacing-lg) var(--spacing-md);
-}
-
-.card__link {
-  display: inline-block;
-  margin-top: auto;
-  padding-top: var(--spacing-md);
-  font-family: var(--font-heading);
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--color-secondary);
-  text-decoration: none;
-}
-
-.card__link:hover {
-  color: var(--color-primary);
+.site-feature__hit:hover .site-link,
+.site-feature__hit:focus-visible .site-link,
+.site-card__hit:hover .site-link,
+.site-card__hit:focus-visible .site-link {
+  text-decoration: underline;
 }
 
 .about-photo {
@@ -220,8 +266,8 @@ html {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1rem 1.5rem;
-  margin: 1rem 0 0;
+  gap: 1.15rem 1.75rem;
+  margin: 1.15rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -233,25 +279,48 @@ html {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1rem 1.5rem;
+  gap: 1.15rem 1.75rem;
   max-width: 100%;
 }
 
 .logo-row li {
   display: flex;
   align-items: center;
+  justify-content: center;
   flex: 0 0 auto;
   margin: 0;
+  min-height: 2.5rem;
   line-height: 0;
 }
 
 .logo-row img {
   display: block;
-  height: 40px;
   width: auto;
-  max-height: 40px;
-  max-width: none;
+  height: 2rem;
+  max-width: 10.5rem;
   object-fit: contain;
+  /* Blue-shaded grayscale that matches the site navy/cyan theme. */
+  filter: grayscale(1) sepia(0.55) hue-rotate(180deg) saturate(1.5) brightness(0.72);
+  opacity: 0.78;
+  transition: filter var(--transition-base), opacity var(--transition-base);
+}
+
+/* Optical size tweaks: thin/light marks read smaller than dense wordmarks. */
+.logo-row img[src*="german-riding"],
+.logo-row img[src*="helyum"],
+.logo-row img[src*="event-my"] {
+  height: 2.35rem;
+}
+
+.logo-row img[src*="woxxer"],
+.logo-row img[src*="sportradar"] {
+  height: 1.7rem;
+}
+
+.logo-row img:hover,
+.logo-row img:focus-visible {
+  filter: none;
+  opacity: 1;
 }
 
 #about .row {
@@ -275,6 +344,16 @@ html {
     max-width: none;
     white-space: nowrap;
     font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .site-feature__media {
+    margin-top: 1.25rem;
+  }
+
+  .site-feature__media img {
+    height: auto;
   }
 }
 
